@@ -1,4 +1,7 @@
-fastai
-gradio
-torch
-torchvision
+fastai==2.8.7
+fastcore==1.13.3
+fasttransform==0.0.2
+gradio==5.50.0
+torch==2.11.0+cpu
+torchvision==0.26.0+cpu
+pillow==11.3.0
