@@ -1,4 +1,4 @@
-from fastai.vision.widgets import *
+from fastai.vision.all import *
 import gradio as gr
 
 
